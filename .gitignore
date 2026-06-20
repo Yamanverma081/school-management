@@ -1,0 +1,28 @@
+# Dependencies
+/node_modules
+
+# Compiled output
+/dist
+/build
+*.tsbuildinfo
+
+# Tests / coverage
+/coverage
+.nyc_output
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment — never commit real secrets
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+.idea
+*.swp
+
+# Docker volumes (local)
+/.docker-data
